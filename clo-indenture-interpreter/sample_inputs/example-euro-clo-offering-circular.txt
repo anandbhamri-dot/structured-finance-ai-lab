@@ -1,0 +1,418 @@
+Page 1
+FICTIONAL SAMPLE DOCUMENT
+
+This is not a real offering circular. It was written from scratch for the CLO Indenture
+Interpreter, as a test and demonstration document. Every name, figure and date in it is made up.
+It follows the general layout of a European CLO 2.0 offering circular and its terms and conditions
+of the notes, so the page's text reader can be tried on a European deal, and its terms match the
+built-in Example Euro CLO I deal.
+
+OFFERING CIRCULAR
+
+Example Euro CLO I DAC, as Issuer
+(a designated activity company incorporated in Ireland)
+
+with Example Credit Partners Europe LLP as Collateral Manager
+and Example Trustees (Ireland) Limited as Trustee
+
+EUR 2,000,000 Class X Senior Secured Floating Rate Notes due 2031
+EUR 244,000,000 Class A Senior Secured Floating Rate Notes due 2031
+EUR 44,000,000 Class B Senior Secured Floating Rate Notes due 2031
+EUR 26,000,000 Class C Deferrable Mezzanine Floating Rate Notes due 2031
+EUR 24,000,000 Class D Deferrable Mezzanine Floating Rate Notes due 2031
+EUR 22,000,000 Class E Deferrable Junior Floating Rate Notes due 2031
+EUR 12,000,000 Class F Deferrable Junior Floating Rate Notes due 2031
+EUR 36,800,000 Subordinated Notes due 2031
+
+The Notes will be issued on or about 28 June 2018.
+
+Page 2
+OVERVIEW OF THE NOTES
+
+Class Designation
+Class X Senior Secured Floating Rate Notes
+Class A Senior Secured Floating Rate Notes
+Class B Senior Secured Floating Rate Notes
+Class C Deferrable Mezzanine Floating Rate Notes
+Class D Deferrable Mezzanine Floating Rate Notes
+Class E Deferrable Junior Floating Rate Notes
+Class F Deferrable Junior Floating Rate Notes
+Subordinated Notes
+Initial Principal Amount
+EUR 2,000,000 EUR 244,000,000 EUR 44,000,000 EUR 26,000,000 EUR 24,000,000 EUR 22,000,000 EUR 12,000,000 EUR 36,800,000
+Interest Rate
+3-month EURIBOR + 0.55% 3-month EURIBOR + 0.88% 3-month EURIBOR + 1.60% 3-month EURIBOR + 2.10% 3-month EURIBOR + 3.10% 3-month EURIBOR + 5.20% 3-month EURIBOR + 7.10% N/A
+Interest Deferrable
+No No No Yes Yes Yes Yes N/A
+Ratings (Moody's / Fitch)
+Aaa / AAA Aaa / AAA Aa2 / AA A2 / A Baa3 / BBB- Ba3 / BB- B3 / B- Not rated
+Maturity Date
+Payment Date falling in July 2031
+
+Interest on each Class of Rated Notes accrues on an Actual/360 basis at three-month EURIBOR plus
+the margin shown above. The Class X Notes are repaid in instalments from Interest Proceeds as set
+out in the definition of Class X Principal Amortisation Amount.
+
+Page 3
+TERMS AND CONDITIONS OF THE NOTES
+
+Condition 1. Definitions
+
+"Administrative Expenses" means the fees, expenses and indemnities owed by the Issuer to its
+agents, the Rating Agencies, the corporate services provider, the listing agent, accountants and
+counsel, paid in the order set out in the Trust Deed.
+
+"Caa Obligations" means Collateral Debt Obligations (other than Defaulted Obligations) with a
+Moody's Rating of "Caa1" or lower.
+
+"CCC Obligations" means Collateral Debt Obligations (other than Defaulted Obligations) with a Fitch
+Rating of "CCC+" or lower.
+
+"CCC/Caa Excess" means the greater of (a) the amount by which the Aggregate Principal Balance of
+the Caa Obligations exceeds 7.5 per cent. of the Collateral Principal Amount and (b) the amount by
+which the Aggregate Principal Balance of the CCC Obligations exceeds 7.5 per cent. of the
+Collateral Principal Amount. The obligations with the lowest Market Value make up the excess, and
+each of them is carried in the Adjusted Collateral Principal Amount at its Market Value.
+
+"Class A/B Interest Coverage Test" means the test which is satisfied on a Measurement Date if the
+Class A/B Interest Coverage Ratio is at least equal to 120.00 per cent. The Interest Coverage
+Tests apply from the Determination Date for the second Payment Date.
+
+"Class A/B Par Value Test" means the test which is satisfied on a Measurement Date if the Class
+A/B Par Value Ratio is at least equal to 129.37 per cent.
+
+"Class C Interest Coverage Test" means the test which is satisfied on a Measurement Date if the
+Class C Interest Coverage Ratio is at least equal to 110.00 per cent.
+
+"Class C Par Value Test" means the test which is satisfied on a Measurement Date if the Class C
+Par Value Ratio is at least equal to 120.29 per cent.
+
+"Class D Interest Coverage Test" means the test which is satisfied on a Measurement Date if the
+Class D Interest Coverage Ratio is at least equal to 105.00 per cent.
+
+"Class D Par Value Test" means the test which is satisfied on a Measurement Date if the Class D
+Par Value Ratio is at least equal to 112.33 per cent.
+
+Page 4
+"Class E Interest Coverage Test" means the test which is satisfied on a Measurement Date if the
+Class E Interest Coverage Ratio is at least equal to 102.00 per cent.
+
+"Class E Par Value Test" means the test which is satisfied on a Measurement Date if the Class E
+Par Value Ratio is at least equal to 106.88 per cent.
+
+"Class F Interest Coverage Test" means the test which is satisfied on a Measurement Date if the
+Class F Interest Coverage Ratio is at least equal to 101.00 per cent.
+
+"Class F Par Value Test" means the test which is satisfied on a Measurement Date if the Class F
+Par Value Ratio is at least equal to 103.71 per cent.
+
+"Class X Principal Amortisation Amount" means EUR 250,000 on each Payment Date from and including
+the second Payment Date to and including the ninth Payment Date or, if less, the Principal Amount
+Outstanding of the Class X Notes; on the ninth Payment Date it is the whole Principal Amount
+Outstanding of the Class X Notes. The Class X Notes are not counted in any Par Value Ratio.
+
+"Collateral Principal Amount" means the Aggregate Principal Balance of the Collateral Debt
+Obligations plus the Principal Proceeds standing to the credit of the Principal Account.
+
+"Defaulted Obligation" means a Collateral Debt Obligation on which a payment default is continuing
+or whose obligor is insolvent. A Defaulted Obligation is carried in the Adjusted Collateral
+Principal Amount at the lower of its Market Value and its Moody's Recovery Rate, and at zero once
+the Issuer has held it as a Defaulted Obligation for three years.
+
+"Discount Obligation" means a loan bought for less than 80 per cent. of its principal balance (or
+less than 85 per cent. if it has a Moody's Rating below "B3"), or a bond bought for less than 75
+per cent. (or less than 80 per cent. if rated below "B3"). It is carried at its purchase price
+until its Market Value has stayed above 90 per cent. for 30 consecutive days.
+
+"Effective Date" means the earlier of (a) 30 November 2018 and (b) the first day on which the
+Target Par Amount is reached.
+
+"Expense Reserve Account" means the account of that name into which the Collateral Manager may
+direct deposits to meet future expenses of the Issuer.
+
+"Fitch Maximum Weighted Average Rating Factor Test" means the test run on Fitch's rating factor
+table, whose result the Collateral Manager reports to the Trustee.
+
+"Fitch Minimum Weighted Average Recovery Rate Test" means the test run on Fitch's recovery rate
+tables, whose result the Collateral Manager reports to the Trustee.
+
+Page 5
+"Incentive Collateral Management Fee" means the fee payable to the Collateral Manager once the
+Holders of the Subordinated Notes have received an Internal Rate of Return of 12 per cent., equal
+to 20 per cent. of any remaining Interest Proceeds and Principal Proceeds.
+
+"Issue Date" means 28 June 2018.
+
+"Maturity Date" means the Payment Date falling in July 2031.
+
+"Minimum Weighted Average Fixed Coupon Test" means the test which is satisfied if the Weighted
+Average Fixed Coupon is equal to or greater than 4.50 per cent.
+
+"Minimum Weighted Average Floating Spread Test" means the test which is satisfied if the Weighted
+Average Floating Spread is equal to or greater than 3.60 per cent.
+
+"Moody's Maximum Weighted Average Rating Factor Test" means the test which is satisfied if the
+Moody's Weighted Average Rating Factor does not exceed 3,100.
+
+"Moody's Minimum Diversity Test" means the test which is satisfied if the Diversity Score is equal
+to or greater than 40.
+
+"Moody's Minimum Weighted Average Recovery Rate Test" means the test which is satisfied if the
+Moody's Weighted Average Recovery Rate is greater than or equal to 43.0 per cent.
+
+"Non-Call Period" means the period from and including the Issue Date to but excluding the Payment
+Date falling in July 2020.
+
+"Non-Euro Obligation" means a Collateral Debt Obligation denominated in a currency other than Euro.
+
+"Note Payment Sequence" means the redemption, first, of the Class A Notes, then the Class B Notes,
+then the Class C Notes, then the Class D Notes, then the Class E Notes and then the Class F Notes,
+each with any Deferred Interest on it and each until redeemed in full.
+
+"Participating Member State" means a member state of the European Union whose lawful currency is
+the Euro.
+
+"Payment Date" means the 15th day of January, April, July and October in each year, commencing in
+January 2019, and the Maturity Date.
+
+Page 6
+"Reinvestment Par Value Test" means the test which is satisfied on a Measurement Date during the
+Reinvestment Period if the Class F Par Value Ratio is at least equal to 104.21 per cent.
+
+"Reinvestment Period" means the period from and including the Issue Date to and including the
+earliest of (i) the Payment Date falling in July 2022, (ii) the date of acceleration of the Notes
+and (iii) the date on which the Collateral Manager can no longer reinvest.
+
+"Senior Collateral Management Fee" means the fee payable to the Collateral Manager on each Payment
+Date equal to 0.15 per cent. per annum of the Collateral Principal Amount, computed on an
+Actual/360 basis.
+
+"Senior Expenses Cap" means, for each Payment Date, the sum of (a) 0.025 per cent. per annum of the
+Collateral Principal Amount and (b) EUR 300,000 per annum.
+
+"Subordinated Collateral Management Fee" means the fee payable to the Collateral Manager on each
+Payment Date equal to 0.35 per cent. per annum of the Collateral Principal Amount, computed on an
+Actual/360 basis. The Collateral Manager may elect to defer all or part of it.
+
+"Target Par Amount" means EUR 400,000,000.
+
+"Weighted Average Life Test" means the test which is satisfied if the weighted average life of the
+Collateral Debt Obligations is on or before 9 years minus the time elapsed since the Issue Date.
+
+Condition 6. Interest
+
+Interest on the Rated Notes accrues at three-month EURIBOR plus the applicable margin. If EURIBOR
+for an accrual period is less than zero, it shall be deemed to be zero for that period.
+
+Page 7
+Condition 3(c). Priorities of Payments
+
+(i) On each Payment Date, Interest Proceeds shall be applied in the following order of priority
+(the "Interest Priority of Payments"):
+
+(A) to the payment of taxes owing by the Issuer, if any;
+
+(B) to the payment of accrued and unpaid Trustee Fees and Expenses and then Administrative
+Expenses, up to an amount equal to the Senior Expenses Cap for the related Due Period;
+
+(C) at the discretion of the Collateral Manager, to the deposit into the Expense Reserve Account
+of an amount up to the Expense Reserve Account cap;
+
+(D) to the payment of the Senior Collateral Management Fee due on such Payment Date;
+
+(E) to the payment of any amounts scheduled to be paid to a Hedge Counterparty under a Hedge
+Agreement, other than Defaulted Hedge Termination Payments;
+
+(F) to the payment, pro rata and pari passu, of accrued and unpaid interest on the Class X Notes and
+the Class A Notes and of the Class X Principal Amortisation Amount due on such Payment Date;
+
+(G) to the payment of accrued and unpaid interest on the Class B Notes;
+
+(H) if either of the Class A/B Coverage Tests is not satisfied on the related Determination Date,
+to the redemption of the Notes in accordance with the Note Payment Sequence to the extent needed
+for each Class A/B Coverage Test to be satisfied;
+
+(I) to the payment of accrued and unpaid interest on the Class C Notes and then of any Deferred
+Interest on the Class C Notes;
+
+(J) if either of the Class C Coverage Tests is not satisfied on the related Determination Date, to
+the redemption of the Notes in accordance with the Note Payment Sequence to the extent needed for
+each Class C Coverage Test to be satisfied;
+
+Page 8
+(K) to the payment of accrued and unpaid interest on the Class D Notes and then of any Deferred
+Interest on the Class D Notes;
+
+(L) if either of the Class D Coverage Tests is not satisfied on the related Determination Date, to
+the redemption of the Notes in accordance with the Note Payment Sequence to the extent needed for
+each Class D Coverage Test to be satisfied;
+
+(M) to the payment of accrued and unpaid interest on the Class E Notes and then of any Deferred
+Interest on the Class E Notes;
+
+(N) if either of the Class E Coverage Tests is not satisfied on the related Determination Date, to
+the redemption of the Notes in accordance with the Note Payment Sequence to the extent needed for
+each Class E Coverage Test to be satisfied;
+
+(O) to the payment of accrued and unpaid interest on the Class F Notes and then of any Deferred
+Interest on the Class F Notes;
+
+(P) if either of the Class F Coverage Tests is not satisfied on the related Determination Date, to
+the redemption of the Notes in accordance with the Note Payment Sequence to the extent needed for
+each Class F Coverage Test to be satisfied;
+
+(Q) during the Reinvestment Period, if the Reinvestment Par Value Test is not satisfied on the
+related Determination Date, the lesser of (x) 50 per cent. of the remaining Interest Proceeds and
+(y) the amount needed for the Reinvestment Par Value Test to be satisfied, to the Principal Account
+to buy Substitute Collateral Debt Obligations;
+
+(R) to the payment of the Subordinated Collateral Management Fee due on such Payment Date, less any
+part of it the Collateral Manager elects to defer;
+
+(S) to the payment of any Trustee Fees and Expenses and Administrative Expenses not paid under
+paragraph (B) above because of the Senior Expenses Cap, and then of any Defaulted Hedge
+Termination Payments;
+
+(T) to the Holders of the Subordinated Notes until they have received an Internal Rate of Return
+of 12 per cent.; and
+
+(U) any remaining Interest Proceeds, 20 per cent. to the Collateral Manager as the Incentive
+Collateral Management Fee and 80 per cent. to the Holders of the Subordinated Notes.
+
+Page 9
+(ii) On each Payment Date, Principal Proceeds shall be applied in the following order of priority
+(the "Principal Priority of Payments"):
+
+(A) to pay the amounts referred to in paragraphs (A) to (G) of the Interest Priority of Payments,
+in that order, to the extent not paid in full from Interest Proceeds;
+
+(B) if any of the Coverage Tests is not satisfied on the related Determination Date after the
+application of Interest Proceeds, to the redemption of the Notes in accordance with the Note
+Payment Sequence until each Coverage Test is satisfied;
+
+(C) on any Special Redemption Date, the Special Redemption Amount to the redemption of the Notes in
+accordance with the Note Payment Sequence;
+
+(D) during the Reinvestment Period, to the Principal Account to buy Substitute Collateral Debt
+Obligations;
+
+(E) after the Reinvestment Period, to the redemption of the Notes in accordance with the Note
+Payment Sequence;
+
+(F) to pay the amount referred to in paragraph (R) of the Interest Priority of Payments, to the
+extent not paid in full;
+
+(G) to the payment of any Trustee Fees and Expenses and Administrative Expenses not paid in full
+under the Interest Priority of Payments, and then of any Defaulted Hedge Termination Payments;
+
+(H) after the Rated Notes have been redeemed in full, to the Holders of the Subordinated Notes until
+they have received an Internal Rate of Return of 12 per cent.; and
+
+(I) any remaining Principal Proceeds, 20 per cent. to the Collateral Manager as the Incentive
+Collateral Management Fee and 80 per cent. to the Holders of the Subordinated Notes.
+
+Page 10
+Condition 11(b). Application of monies after acceleration
+
+After the Notes have been accelerated following an Event of Default, and on the Maturity Date, all
+monies received by the Trustee shall be applied in the following order of priority (the
+"Post-Acceleration Priority of Payments"):
+
+(A) to the payment of taxes owing by the Issuer, and then of Trustee Fees and Expenses and
+Administrative Expenses up to the Senior Expenses Cap;
+
+(B) to the payment of any Hedge termination payments other than Defaulted Hedge Termination
+Payments;
+
+(C) to the payment of the Senior Collateral Management Fee;
+
+(D) to the payment, pro rata and pari passu, of accrued and unpaid interest on the Class X Notes
+and the Class A Notes;
+
+(E) to the payment, pro rata and pari passu, of principal of the Class X Notes and the Class A
+Notes until redeemed in full;
+
+(F) to the payment of interest on the Class B Notes and then of principal of the Class B Notes
+until redeemed in full;
+
+(G) to the payment of interest on the Class C Notes (including Deferred Interest) and then of
+principal of the Class C Notes until redeemed in full;
+
+(H) to the payment of interest on the Class D Notes (including Deferred Interest) and then of
+principal of the Class D Notes until redeemed in full;
+
+(I) to the payment of interest on the Class E Notes (including Deferred Interest) and then of
+principal of the Class E Notes until redeemed in full;
+
+(J) to the payment of interest on the Class F Notes (including Deferred Interest) and then of
+principal of the Class F Notes until redeemed in full;
+
+(K) to the payment of the Subordinated Collateral Management Fee and any Cumulative Deferred
+Management Fee;
+
+(L) to the payment of any Administrative Expenses not paid in full above, and then of any Defaulted
+Hedge Termination Payments;
+
+(M) to the Holders of the Subordinated Notes until they have received an Internal Rate of Return of
+12 per cent.; and
+
+(N) any remaining amounts, 20 per cent. to the Collateral Manager as the Incentive Collateral
+Management Fee and 80 per cent. to the Holders of the Subordinated Notes.
+
+Page 11
+COLLATERAL MANAGEMENT
+
+Portfolio Profile Tests
+
+"Portfolio Profile Tests" means the tests which are satisfied on a Measurement Date if, in the
+aggregate, the Collateral Debt Obligations comply with each of the following, each measured as a
+percentage of the Collateral Principal Amount:
+
+(a) not less than 90 per cent. shall consist of Senior Secured Obligations;
+
+(b) not more than 10 per cent. shall consist of Unsecured Senior Obligations, Second Lien Loans,
+Mezzanine Obligations and High Yield Bonds;
+
+(c) not more than 2.5 per cent. shall be issued by a single obligor, except that up to three
+obligors may each represent up to 3.0 per cent.;
+
+(d) not more than 30 per cent. shall consist of Non-Euro Obligations;
+
+(e) not more than 10 per cent. shall consist of Fixed Rate Collateral Debt Obligations;
+
+(f) not more than 5 per cent. shall consist of Current Pay Obligations;
+
+(g) not more than 5 per cent. shall consist of Revolving Obligations and Delayed Drawdown
+Collateral Debt Obligations;
+
+(h) not more than 7.5 per cent. shall consist of Caa Obligations;
+
+(i) not more than 7.5 per cent. shall consist of CCC Obligations;
+
+(j) not more than 30 per cent. shall consist of Cov-Lite Loans;
+
+(k) not more than 5 per cent. shall consist of Semi-Annual Obligations;
+
+Page 12
+(l) not more than 10 per cent. shall consist of Participations;
+
+(m) not more than 10 per cent. shall be issued by obligors in any one Moody's Industry
+Classification, except that up to two Moody's Industry Classifications may each represent up to
+12 per cent.;
+
+(n) not more than 30 per cent. shall be issued by obligors Domiciled outside the Participating
+Member States;
+
+(o) not more than 5 per cent. shall consist of PIK Obligations; and
+
+(p) not more than 5 per cent. shall consist of DIP Obligations.
+
+Collateral Quality Tests
+
+The Collateral Quality Tests are the Moody's Maximum Weighted Average Rating Factor Test, the Fitch
+Maximum Weighted Average Rating Factor Test, the Minimum Weighted Average Floating Spread Test, the
+Minimum Weighted Average Fixed Coupon Test, the Weighted Average Life Test, the Moody's Minimum
+Diversity Test, the Moody's Minimum Weighted Average Recovery Rate Test and the Fitch Minimum
+Weighted Average Recovery Rate Test, each as defined in Condition 1.
+
+[End of fictional sample document]
